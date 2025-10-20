@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sistema PDV - VIDA SAUDAVEL</title>
@@ -412,7 +411,6 @@
         box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
       }
 
-      /* Estilos para Gerenciamento de Caixa */
       .cash-management-card {
         margin-bottom: 1rem;
       }
@@ -440,7 +438,6 @@
         background-color: #ffebee;
       }
 
-      /* Estilos para o Modal de Busca */
       .modal {
         position: fixed;
         top: 0;
@@ -501,13 +498,8 @@
         align-items: center;
       }
     </style>
-    <script type="text/javascript" src="./index.js" defer=""></script>
-    <link rel="stylesheet" href="./index.css">
-    <script type="text/javascript" src="./index.js" defer=""></script>
-    <link rel="stylesheet" href="./index.css">
-  </head>
-
-  <body>
+</head>
+<body>
     <div id="authSection">
       <h3>Login / Cadastro</h3>
       <input type="email" id="email" placeholder="Email">
@@ -1835,7 +1827,7 @@
           loadProductsFromDatabase();
           loadCashData();
           updateTime();
-          barcodeInputEl.focus();
+          setTimeout(() => barcodeInputEl.focus(), 1000);
         } else {
           authSection.classList.remove('hidden');
           header.classList.add('hidden');
@@ -1939,8 +1931,5 @@
         }
       }, 100);
     </script>
-
-
-  </body>
-
+</body>
 </html>
